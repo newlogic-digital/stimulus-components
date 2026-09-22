@@ -1,6 +1,6 @@
 import { Controller } from '@hotwired/stimulus'
 
-export class Paginator extends Controller {
+export class NajaPaginator extends Controller {
   static targets = ['append', 'scroll']
 
   scroll() {
