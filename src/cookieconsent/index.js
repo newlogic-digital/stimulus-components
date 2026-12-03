@@ -54,6 +54,7 @@ export class CookieConsentDialog extends CookieConsentCommon {
 export class CookieConsentForm extends CookieConsentCommon {
   connect() {
     document.querySelector('.x-cookieconsent-dialog')?.close()
+    document.querySelector('.x-cookieconsent-dialog').removeAttribute('data-closed')
 
     this.element.querySelectorAll('input:not([disabled])').forEach((input) => {
       input.checked = false
